@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "leakage-free-cnn-evaluation",
+    "date": "2026-12-30",
+    "category": "COMPUTER VISION",
+    "title": "Fixing Threshold & Aggregation Leakage in Small-Sample CNNs",
+    "summary": "Nested holdout evaluation, mask-aware patching, and why PR-AUC and MCC expose small-sample limits on AITEX.",
+    "path": "notes/2026-12-leakage-free-cnn-evaluation.md",
+    "source_repo": "MahdiHbb1/fabric-defect-cnn-dual-branch-cnn"
+  },
+  {
+    "slug": "fraudlens-train-inference-skew",
+    "date": "2026-12-30",
+    "category": "PRODUCTION ML",
+    "title": "Eliminating Train/Inference Encoding Skew in FraudLens",
+    "summary": "Isolating Display View from Model View, restoring alphabetical LabelEncoder parity, and engineering balance-error features.",
+    "path": "notes/2026-12-fraudlens-train-inference-skew.md",
+    "source_repo": "MahdiHbb1/fraud-app-project"
+  },
+  {
+    "slug": "deterministic-ai-anomaly-triage",
+    "date": "2026-12-30",
+    "category": "AI SYSTEMS",
+    "title": "Deterministic Rules First, LLM Explanations Second in Alert Triage",
+    "summary": "Separating auditable rule scoring from LLM narratives and bounding multi-turn memory with peek, rewind, forget, and compact.",
+    "path": "notes/2026-12-deterministic-ai-anomaly-triage.md",
+    "source_repo": "MahdiHbb1/signalrewind"
+  }
+]
